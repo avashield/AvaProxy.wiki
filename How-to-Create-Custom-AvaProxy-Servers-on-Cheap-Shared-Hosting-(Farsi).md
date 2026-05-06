@@ -41,7 +41,7 @@ AvaProxy یک **راهکار پراکسی مدرن، امن و خانواده پ
 4. برنامه وضعیت دسترسی سرور را بررسی می‌کند.
 
 اگر همه‌چیز درست باشد، سرور اضافه شده و آماده استفاده خواهد بود.
-<img width="531" height="517" alt="image" src="https://github.com/user-attachments/assets/b799afbc-0650-47b6-9be6-72abd5d0d571" />
+<img width="531" height="517" alt="490113851-b799afbc-0650-47b6-9be6-72abd5d0d571" src="https://github.com/user-attachments/assets/2b2bb9bf-d5da-461a-b6d7-ec4d106fb538" />
 
 ---
 
@@ -121,7 +121,7 @@ https://ava.yourdomain.com
 
 📖 [راهنمای کامل تنظیم رابط مدیریتی](https://github.com/avashield/AvaProxy/wiki)
 
-<img width="1195" height="499" alt="image" src="https://github.com/user-attachments/assets/9e2283bd-8422-40ac-8643-b244095c61e6" />  
+<img width="1195" height="499" alt="482859247-9e2283bd-8422-40ac-8643-b244095c61e6" src="https://github.com/user-attachments/assets/53b3b3a1-e087-4a83-8c25-c17922387cfe" />
 
 ---
 
