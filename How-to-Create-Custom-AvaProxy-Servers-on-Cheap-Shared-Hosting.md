@@ -78,6 +78,8 @@ Download the server package from here:
 
 Look for the file named: `AvaProxy-ServerHosted-*`
 
+If your hosting provider uses **IIS**, download **AvaProxy-ServerHosted-portable.zip**. IIS does not support single-file deployments.
+
 ---
 
 ### Install the AvaProxy Server

@@ -87,6 +87,8 @@ AvaProxy یک **راهکار پراکسی مدرن، امن و خانواده پ
 برای دانلود به‌دنبال فایلی با نام:
 `AvaProxy-ServerHosted-*` باشید.
 
+اگر هاست شما از **IIS** استفاده می‌کند، فقط فایل **AvaProxy-ServerHosted-portable.zip** را دانلود کنید. **IIS** از استقرارهای single-file پشتیبانی نمی‌کند.
+
 ---
 
 ### نصب AvaProxy Server

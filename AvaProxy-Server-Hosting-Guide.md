@@ -8,6 +8,7 @@ The **AvaProxy Server for Hostings** is designed to run in shared hosting enviro
   - ASP.NET Core (.NET 9.0 or newer)
   - Deployment via FTP, WebDeploy, or control panel
 - AvaProxy Server Hosting build (get it from [Releases](https://github.com/avashield/AvaProxy/releases))
+- If your hosting environment uses **IIS**, deploy **AvaProxy-ServerHosted-portable.zip**. IIS does not support single-file deployments.
 
 ---
 
@@ -28,6 +29,7 @@ That said, here’s a polished version of the steps ChatGPT provided (cleaned an
 ### 1. **Download the AvaProxy Server Hosting Prebuilt Deployment**
 - Get the latest release from:  
   👉 [GitHub Releases](https://github.com/avashield/AvaProxy/releases)
+- For **IIS-based hosting** (including many Windows shared hosts), use **AvaProxy-ServerHosted-portable.zip** only.
 
 ### 2. **Upload to Your Hosting Provider**
 - Use **FTP**, **File Manager**, or **WebDeploy** (depending on your host)

@@ -36,6 +36,7 @@ The **Hosting** version is ideal if:
 - Your host supports **ASP.NET Core apps**
 - You want a **low-cost** or even **free-tier** way to run a server  
 - You prefer not to manage system-level configurations
+- If your host uses **IIS**, you should deploy **AvaProxy-ServerHosted-portable.zip** instead of a platform specific package
 
 🔹 Supported environments include (but not limited to):  
 - **Azure App Services**  
