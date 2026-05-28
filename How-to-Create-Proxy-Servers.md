@@ -9,7 +9,7 @@ Thank you for your interest in helping **spread digital freedom** by setting up 
 To get started, make sure you have:
 
 -[.NET Runtime](https://dotnet.microsoft.com/en-us/download) installed  
-  👉 **Version: .NET 9.0** (or newer if supported in future versions)
+  👉 **Version: .NET 10.0** (or newer if supported in future versions)
 
 ---
 
