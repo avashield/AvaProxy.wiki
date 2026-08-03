@@ -37,6 +37,8 @@ Steps:
 
 If everything is working, the server will be added and ready to use.
 
+<img width="400" alt="" src="https://github.com/user-attachments/assets/cad1ff33-e59f-4aa8-8eda-1ffb248d047f" />
+
 ---
 
 ## Create AvaProxy Servers on Shared Hosting
