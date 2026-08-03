@@ -112,7 +112,7 @@ From here you can add users and manage shared secrets.
 
 📖 [Read the full Admin UI setup guide](https://github.com/avashield/AvaProxy/wiki)
 
-<img width="1195" height="499" alt="" src="https://github.com/user-attachments/assets/4745e1bc-61d5-42e9-8535-cba8b572e054" />
+<img width="1195" alt="" src="https://github.com/user-attachments/assets/4745e1bc-61d5-42e9-8535-cba8b572e054" />
 
 ---
 
