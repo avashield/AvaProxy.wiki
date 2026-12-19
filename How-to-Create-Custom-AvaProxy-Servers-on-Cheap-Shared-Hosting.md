@@ -49,7 +49,7 @@ Yes! — you can host **your own AvaProxy server** on cheap shared hosting!
 
 Your hosting must support:
 
-* **ASP.NET Core Runtime 9.0** (required)
+* **ASP.NET Core Runtime 10.0** (required)
 That's all you need!
 
 Other notes:
@@ -108,17 +108,17 @@ https://ava.yourdomain.com
 
 ### Configure the Server via Admin UI
 
-If you see the AvaProxy Admin screen, the installation was successful 🎉.
+If you see the AvaProxy Admin screen, the installation was successful.
 
 From here you can add users and manage shared secrets.
 
-📖 [Read the full Admin UI setup guide](https://github.com/avashield/AvaProxy/wiki)
+[Read the full Admin UI setup guide](https://github.com/avashield/AvaProxy/wiki)
 
 <img width="1195" alt="" src="https://github.com/user-attachments/assets/4745e1bc-61d5-42e9-8535-cba8b572e054" />
 
 ---
 
-## 🎉 Congratulations!
+## Congratulations!
 
 Your server is now running.
 
@@ -130,4 +130,4 @@ Next steps:
 
 ---
 
-⚡Tip: You can run multiple users for family, friends, or teams — all managed from one Admin UI.
+Tip: You can run multiple users for family, friends, or teams — all managed from one Admin UI.

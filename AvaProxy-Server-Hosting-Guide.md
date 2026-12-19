@@ -2,17 +2,17 @@ The **AvaProxy Server for Hostings** is designed to run in shared hosting enviro
 
 ---
 
-## ✅ Requirements
+## Requirements
 
 - A shared hosting provider that supports:
-  - ASP.NET Core (.NET 9.0 or newer)
+  - ASP.NET Core (.NET 10.0 or newer)
   - Deployment via FTP, WebDeploy, or control panel
 - AvaProxy Server Hosting build (get it from [Releases](https://github.com/avashield/AvaProxy/releases))
 - If your hosting environment uses **IIS**, deploy **AvaProxy-ServerHosted-portable.zip**. IIS does not support single-file deployments.
 
 ---
 
-## 🧭 Installation Overview
+## Installation Overview
 
 The process is essentially the same as deploying any ASP.NET Core app to a shared host.
 
@@ -24,11 +24,11 @@ That said, here’s a polished version of the steps ChatGPT provided (cleaned an
 
 ---
 
-## 📦 Step-by-Step Guide
+## Step-by-Step Guide
 
 ### 1. **Download the AvaProxy Server Hosting Prebuilt Deployment**
 - Get the latest release from:  
-  👉 [GitHub Releases](https://github.com/avashield/AvaProxy/releases)
+  [GitHub Releases](https://github.com/avashield/AvaProxy/releases)
 - For **IIS-based hosting** (including many Windows shared hosts), use **AvaProxy-ServerHosted-portable.zip** only.
 
 ### 2. **Upload to Your Hosting Provider**
@@ -43,7 +43,7 @@ That said, here’s a polished version of the steps ChatGPT provided (cleaned an
 ### 4. **Enable WebSockets**
 - Ensure **WebSockets** are enabled in your hosting plan
 - If unsure, contact your hosting provider for assistance  
-  🔹 *While not required, enabling WebSockets improves connection performance*
+  *While not required, enabling WebSockets improves connection performance*
 
 ### 5. **Configure the SSL (HTTPS) [Recommended]**
 - AvaProxy already encrypts and secures the data that's why this is optional.
@@ -57,20 +57,20 @@ That said, here’s a polished version of the steps ChatGPT provided (cleaned an
 
 ---
 
-## 🌍 Supported Hosting Platforms
+## Supported Hosting Platforms
 
-✅ Tested:
+Tested:
 - Azure App Services (Windows or Linux)
 - Plesk Panel with Windows Hosting
 
-🔎 Not Yet Tested (but likely compatible):
+Not Yet Tested (but likely compatible):
 - AWS Elastic Beanstalk (.NET Core)
 - HostGator, GoDaddy (with ASP.NET Core support)
 - Any provider that supports ASP.NET Core deployment
 
 ---
 
-## ✅ After Installation
+## After Installation
 
 Once deployed:
 - Visit your server’s public URL to verify it’s working
@@ -78,4 +78,4 @@ Once deployed:
 
 ---
 
-🛠️ *Need help? Join the [Discussions](https://github.com/avashield/AvaProxy/discussions) to ask questions or share tips with the community!*
+*Need help? Join the [Discussions](https://github.com/avashield/AvaProxy/discussions) to ask questions or share tips with the community!*

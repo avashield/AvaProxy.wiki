@@ -20,7 +20,7 @@ See also: [AvaProxy Transport Types Explained](./AvaProxy-Transport-Types-Explai
 
 | Purpose | Port | Protocol | Accessible From |
 |---|---|---|---|
-| Direct TCP transport | 9000 | TCP | Public (must be opened in firewall) |
+| Direct TCP transport | 11000 | TCP | Public (must be opened in firewall) |
 | Direct HTTPS transport | 443 | TCP | Public (must be opened in firewall) |
 | Admin UI | 29000 | HTTP | Localhost only |
 
@@ -94,7 +94,7 @@ After setup, open the ports that your enabled transport types use. Adjust port n
 ### Windows — Windows Defender Firewall
 
 ```cmd
-netsh advfirewall firewall add rule name="AvaProxy DirectTCP" dir=in action=allow protocol=TCP localport=9000
+netsh advfirewall firewall add rule name="AvaProxy DirectTCP" dir=in action=allow protocol=TCP localport=11000
 netsh advfirewall firewall add rule name="AvaProxy DirectHTTPS" dir=in action=allow protocol=TCP localport=443
 
 ```
@@ -104,7 +104,7 @@ Alternatively, open **Windows Defender Firewall with Advanced Security** and cre
 ### Linux — ufw
 
 ```bash
-sudo ufw allow 9000/tcp
+sudo ufw allow 11000/tcp
 sudo ufw allow 443/tcp
 sudo ufw reload
 
@@ -113,7 +113,7 @@ sudo ufw reload
 ### Linux — firewalld
 
 ```bash
-sudo firewall-cmd --permanent --add-port=9000/tcp
+sudo firewall-cmd --permanent --add-port=11000/tcp
 sudo firewall-cmd --permanent --add-port=443/tcp
 sudo firewall-cmd --reload
 
@@ -125,44 +125,56 @@ sudo firewall-cmd --reload
 
 ### Windows — Windows Service (recommended)
 
-Register AvaProxy as a Windows Service so it starts automatically with the machine and restarts on failure.
+Register AvaProxy as a Windows Service so it starts automatically with the machine and restarts on failure. You need a small free tool for this. Choose one of these two:
 
-Open an elevated Command Prompt or PowerShell and run:
+- **Servy** is a desktop app that runs any program as a Windows Service. Choose it if you prefer to fill in a window and click buttons.
+- **WinSW** is a single file that does the same with a small config file and a few commands. Choose it if you prefer the command line, or set up more than one server.
+
+#### Option A: Servy
+
+1. Download the installer from the [Servy releases page](https://github.com/aelassas/servy/releases/latest) and install it. You can also run `winget install servy`.
+2. Open Servy and fill in the **Main** tab:
+   * **Service Name:** `AvaProxyServer`
+   * **Process Path:** `C:\AvaServer\AvaServer.exe`
+   * **Startup Directory:** `C:\AvaServer`
+   * **Startup Type:** Automatic
+3. In the **Recovery** tab, turn on **Enable Health Monitoring** and set **Recovery Action** to **Restart Service**.
+4. Click **Install**, then **Start**.
+
+To remove the service later, click **Stop** and then **Uninstall** in Servy.
+
+#### Option B: WinSW
+
+1. Download `WinSW-x64.exe` from the [WinSW releases page](https://github.com/winsw/winsw/releases/latest).
+2. Copy it to `C:\AvaServer` and rename it to `AvaProxyServer.exe`.
+3. In the same folder, create a file named `AvaProxyServer.xml`:
+
+```xml
+<service>
+  <id>AvaProxyServer</id>
+  <name>AvaProxy Dedicated Server</name>
+  <description>AvaProxy Dedicated Server</description>
+  <executable>C:\AvaServer\AvaServer.exe</executable>
+  <workingdirectory>C:\AvaServer</workingdirectory>
+  <onfailure action="restart" delay="5 sec"/>
+</service>
+```
+
+4. Open an elevated Command Prompt and run:
 
 ```cmd
-sc.exe create AvaProxyServer binPath= "C:\AvaServer\AvaServer.exe --windows-service" start= auto DisplayName= "AvaProxy Dedicated Server"
-sc.exe description AvaProxyServer "AvaProxy Dedicated Server"
-sc.exe start AvaProxyServer
-
+cd /d C:\AvaServer
+AvaProxyServer.exe install
+AvaProxyServer.exe start
 ```
 
 To remove the service later:
 
 ```cmd
-sc.exe stop AvaProxyServer
-sc.exe delete AvaProxyServer
-
+cd /d C:\AvaServer
+AvaProxyServer.exe stop
+AvaProxyServer.exe uninstall
 ```
-
-### Windows — NSSM (alternative)
-
-[NSSM](https://nssm.cc) (Non-Sucking Service Manager) is a widely used wrapper that registers any executable as a Windows Service, with built-in restart-on-crash and log file configuration through a GUI.
-
-1. Download NSSM from [https://nssm.cc/download](https://nssm.cc/download)
-2. Open an elevated Command Prompt and run:
-
-```cmd
-nssm install AvaProxyServer
-
-```
-
-3. In the GUI that opens:
-* **Path:** `C:\AvaServer\AvaServer.exe`
-* **Startup directory:** `C:\AvaServer`
-
-
-4. Click **Install service**
-5. Start it with `nssm start AvaProxyServer` or from the Windows Services panel
 
 ---
 

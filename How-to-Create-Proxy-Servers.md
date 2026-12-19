@@ -1,34 +1,34 @@
-# 🛠️ How to Create Proxy Servers with AvaProxy
+# How to Create Proxy Servers with AvaProxy
 
 Thank you for your interest in helping **spread digital freedom** by setting up an **AvaProxy Server**. Whether you’re hosting for friends, family, or the broader community, AvaProxy makes it easy to deploy a secure, censorship-resistant proxy server.
 
 ---
 
-## ✅ Prerequisites
+## Prerequisites
 
 To get started, make sure you have:
 
 -[.NET Runtime](https://dotnet.microsoft.com/en-us/download) installed  
-  👉 **Version: .NET 10.0** (or newer if supported in future versions)
+  **Version: .NET 10.0** (or newer if supported in future versions)
 
 ---
 
-## 📦 Choosing the Right AvaProxy Server Type
+## Choosing the Right AvaProxy Server Type
 
 AvaProxy offers two server variants to match different hosting environments:
 
 ### 1. **AvaProxy Server for Hostings**
 Designed for **shared or managed hosting** platforms that support ASP.NET applications.
 
-> 📘 Refer to the [Hosting Installation Guide](https://github.com/avashield/AvaProxy/wiki/AvaProxy-Server-Hosting-Guide)
+> Refer to the [Hosting Installation Guide](https://github.com/avashield/AvaProxy/wiki/AvaProxy-Server-Hosting-Guide)
 ### 2. **AvaProxy Server for VPS**
 Built for **VPS or dedicated server environments** where you have full control over the OS and runtime.
 
-> 📘 Refer to the [VPS Installation Guide](https://github.com/avashield/AvaProxy/wiki/AvaProxy-Server-VPS-Guide)
+> Refer to the [VPS Installation Guide](https://github.com/avashield/AvaProxy/wiki/AvaProxy-Server-VPS-Guide)
 
 ---
 
-## 🧭 When to Choose AvaProxy Server for Hostings
+## When to Choose AvaProxy Server for Hostings
 
 The **Hosting** version is ideal if:
 
@@ -38,7 +38,7 @@ The **Hosting** version is ideal if:
 - You prefer not to manage system-level configurations
 - If your host uses **IIS**, you should deploy **AvaProxy-ServerHosted-portable.zip** instead of a platform specific package
 
-🔹 Supported environments include (but not limited to):  
+Supported environments include (but not limited to):  
 - **Azure App Services**  
 - **AWS Elastic Beanstalk** (for .NET Core)  
 - **Plesk with Windows hosting plans**  
@@ -46,7 +46,7 @@ The **Hosting** version is ideal if:
 
 ---
 
-## 🧭 When to Choose AvaProxy Server for VPS
+## When to Choose AvaProxy Server for VPS
 
 The **VPS** version is best if you:
 
@@ -56,7 +56,7 @@ The **VPS** version is best if you:
 - Plan to run **multiple AvaProxy Server instances**  
 - Prefer to host **privately or at scale** without relying on shared services
 
-🔹 Suitable for environments like:  
+Suitable for environments like:  
 - **DigitalOcean**, **Linode**, **Vultr**, etc.  
 - **AWS EC2**, **Google Cloud Compute Engine**, **Azure Virtual Machines**  
 - Self-hosted or **on-premise machines**
@@ -65,4 +65,4 @@ Because you control the OS, you can configure more advanced features, run AvaPro
 
 ---
 
-✍️ *More detailed instructions (including setup, configuration, and deployment tips) coming soon...*
+*More detailed instructions (including setup, configuration, and deployment tips) coming soon...*

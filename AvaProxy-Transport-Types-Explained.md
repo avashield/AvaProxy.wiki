@@ -1,6 +1,6 @@
 ﻿AvaProxy uses its own **Ava Protocol** to securely encrypt and transmit data between the client and server. The *transport type* is the underlying channel that carries this encrypted traffic — think of it as the road the data travels on.
 
-Choosing the right transport type depends on **where your server is hosted** and **what your network or ISP allows**.
+You don't need to choose one. All the transport types your server supports are **enabled by default, and we recommend keeping it that way**. The app tries them in order and uses the first one that works. Change them only if you are sure what you are doing.
 
 
 ## How It Works
@@ -36,12 +36,12 @@ Direct, bare communication using the Ava Protocol over a plain TCP connection. N
 
 | | |
 |---|---|
-| **Speed** | ⭐⭐⭐⭐⭐ Fastest |
+| **Speed** | Fastest |
 | **Disguise** | Looks like raw TCP traffic |
 | **Extra encryption** | Ava Protocol only |
 | **Best for** | Networks with no filtering or restrictions |
 
-**Choose this when** your network is open and you want maximum performance.
+**Useful when** your network is open and you want maximum performance.
 
 ---
 
@@ -53,12 +53,12 @@ Wraps Ava Protocol traffic inside a standard TLS (HTTPS) connection. To outside 
 
 | | |
 |---|---|
-| **Speed** | ⭐⭐⭐⭐ Fast |
+| **Speed** | Fast |
 | **Disguise** | Looks like a normal HTTPS server |
 | **Extra encryption** | TLS on top of Ava Protocol |
 | **Best for** | Networks that monitor or filter traffic |
 
-**Choose this when** you want an added security layer or your traffic needs to blend in with regular HTTPS traffic.
+**Useful when** you want an added security layer or your traffic needs to blend in with regular HTTPS traffic.
 
 ---
 ---
@@ -72,7 +72,7 @@ Hosted transport types work through standard HTTP/HTTPS endpoints, making AvaPro
 
 ---
 
-### Hosted HTTPS WebSocket &nbsp;·&nbsp; `Hosted` &nbsp;·&nbsp; Recommended
+### Hosted HTTPS WebSocket &nbsp;·&nbsp; `Hosted`
 
 > **The best option for hosted environments.**
 
@@ -80,13 +80,13 @@ Adds TLS encryption on top of Ava Protocol and establishes a **WebSocket** conne
 
 | | |
 |---|---|
-| **Speed** | ⭐⭐⭐⭐ Fast |
+| **Speed** | Fast |
 | **Disguise** | Looks like a normal HTTPS server |
 | **Extra encryption** | TLS on top of Ava Protocol |
 | **Requires WebSockets** | Yes |
-| **Best for** | Most hosted environments — start here |
+| **Best for** | Most hosted environments |
 
-**Choose this when** your hosting provider supports WebSockets (most modern providers do).
+**Useful when** your hosting provider supports WebSockets (most modern providers do).
 
 ---
 
@@ -98,13 +98,13 @@ Same as Hosted HTTPS WebSocket but uses standard HTTP request/response cycles in
 
 | | |
 |---|---|
-| **Speed** | ⭐⭐⭐ Good |
+| **Speed** | Good |
 | **Disguise** | Looks like a normal HTTPS server |
 | **Extra encryption** | TLS on top of Ava Protocol |
 | **Requires WebSockets** | No |
 | **Best for** | Hosting providers that do not support WebSockets |
 
-**Choose this when** your hosting plan does not include WebSocket support.
+**Useful when** your hosting plan does not include WebSocket support.
 
 ---
 
@@ -116,13 +116,13 @@ Similar to Hosted HTTPS WebSocket but without the additional TLS layer. Ava Prot
 
 | | |
 |---|---|
-| **Speed** | ⭐⭐⭐⭐ Fast |
+| **Speed** | Fast |
 | **Disguise** | Looks like plain HTTP traffic |
 | **Extra encryption** | Ava Protocol only |
 | **Requires WebSockets** | Yes |
 | **Best for** | Networks or ISPs that block or throttle TLS/HTTPS connections |
 
-**Choose this when** TLS connections are restricted in your network or country, but WebSockets are available.
+**Useful when** TLS connections are restricted in your network or country, but WebSockets are available.
 
 ---
 
@@ -134,7 +134,7 @@ Ava Protocol over plain HTTP with no WebSocket requirement. Uses **HTTP long-pol
 
 | | |
 |---|---|
-| **Speed** | ⭐⭐ Slower |
+| **Speed** | Slower |
 | **Disguise** | Looks like plain HTTP traffic |
 | **Extra encryption** | Ava Protocol only |
 | **Requires WebSockets** | No |
@@ -142,7 +142,7 @@ Ava Protocol over plain HTTP with no WebSocket requirement. Uses **HTTP long-pol
 
 **Limitation:** Because this transport relies on long-running HTTP requests, it may not work on networks or ISPs that actively block or time out large or long-duration downloads and uploads.
 
-**Choose this as a last resort** when TLS is blocked *and* WebSockets are unavailable.
+**Useful as a last resort** when TLS is blocked *and* WebSockets are unavailable.
 
 ---
 ---
@@ -151,12 +151,12 @@ Ava Protocol over plain HTTP with no WebSocket requirement. Uses **HTTP long-pol
 
 | Transport | Server Type | Speed | TLS Layer | WebSocket | Works When... |
 |---|---|---|---|---|---|
-| **Direct TCP** | Dedicated | ⭐⭐⭐⭐⭐ | No | No | Network has no restrictions |
-| **Direct HTTPS** | Dedicated | ⭐⭐⭐⭐ | Yes | No | Traffic monitoring / filtering |
-| **Hosted HTTPS WS** | Hosted | ⭐⭐⭐⭐ | Yes | Yes | Standard hosting (recommended) |
-| **Hosted HTTPS** | Hosted | ⭐⭐⭐ | Yes | No | No WebSocket support |
-| **Hosted HTTP WS** | Hosted | ⭐⭐⭐⭐ | No | Yes | TLS is blocked |
-| **Hosted HTTP** | Hosted | ⭐⭐ | No | No | TLS + WebSockets both blocked |
+| **Direct TCP** | Dedicated | Fastest | No | No | Network has no restrictions |
+| **Direct HTTPS** | Dedicated | Fast | Yes | No | Traffic monitoring / filtering |
+| **Hosted HTTPS WS** | Hosted | Fast | Yes | Yes | Standard hosting |
+| **Hosted HTTPS** | Hosted | Good | Yes | No | No WebSocket support |
+| **Hosted HTTP WS** | Hosted | Fast | No | Yes | TLS is blocked |
+| **Hosted HTTP** | Hosted | Slower | No | No | TLS + WebSockets both blocked |
 
 
 ## A Note on Security
@@ -164,4 +164,4 @@ Ava Protocol over plain HTTP with no WebSocket requirement. Uses **HTTP long-pol
 All transport types are **secure**. The **Ava Protocol** always encrypts your traffic end-to-end, regardless of which transport you choose. Transport types that add TLS simply provide an **extra layer of encryption** and make your traffic harder to distinguish from normal web browsing.
 
 
-*Need help choosing? Join the [Discussions](https://github.com/avashield/AvaProxy/discussions) to get advice from the community.*
+*Need help? Join the [Discussions](https://github.com/avashield/AvaProxy/discussions) to get advice from the community.*
