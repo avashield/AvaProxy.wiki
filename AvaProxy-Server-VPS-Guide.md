@@ -90,7 +90,7 @@ Open this in a browser on the same machine to complete the initial setup wizard.
 1. Open `http://localhost:29000/` in a browser on the server machine. It opens the setup page.
 2. Click **Start Checking** to run the requirement checks, then **Continue**
 3. Create an admin account
-4. Check the **Public Host** (the public IP address or domain that clients connect to), then set the **Display Name** and **Root Domain Name**
+4. Check the **Public Host** (the public IP address or domain that clients connect to), then set the **Display Name** and **Root Domain Name**. Check the capacity values and transport ports, then click **Update Config**
 5. Copy or share the initial access keys, then click **Finish**
 
 You can change the transport ports later in the server settings of the Admin UI.
