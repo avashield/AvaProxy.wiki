@@ -22,7 +22,7 @@ See also: [AvaProxy Transport Types Explained](./AvaProxy-Transport-Types-Explai
 |---|---|---|---|
 | Direct TCP transport | 11000 | TCP | Public (must be opened in firewall) |
 | Direct HTTPS transport | 443 | TCP | Public (must be opened in firewall) |
-| Admin UI | 29000 | HTTP | Localhost only |
+| Admin UI | 29000 | HTTP | Localhost only (default) |
 
 > **Note:** Port 443 requires administrator/root privileges or binding capabilities to run. If you cannot use 443, you can change the Direct HTTPS port in the Admin UI after first run.
 
@@ -34,11 +34,17 @@ Get the latest Dedicated Server build from the Releases page:
 
 [https://github.com/avashield/avaproxy/releases/latest](https://github.com/avashield/avaproxy/releases/latest)
 
-Download the **Dedicated** package and extract it to a directory of your choice (e.g. `C:\AvaServer` on Windows or `/www/wwwroot/avaproxy-dedicated` on Linux).
+Download the **Dedicated** package for your system and extract it to a directory of your choice (e.g. `C:\AvaServer` on Windows or `/www/wwwroot/avaproxy-dedicated` on Linux).
+
+- `AvaProxy-ServerDedicated-win-x64.zip`: Windows (self-contained)
+- `AvaProxy-ServerDedicated-linux-x64.zip`: Linux on Intel or AMD (self-contained)
+- `AvaProxy-ServerDedicated-linux-arm64.zip`: Linux on ARM (self-contained)
 
 ---
 
 ## Running the Server
+
+Run the server from its own folder. It keeps its settings and data in an `App_Data` folder inside the folder you start it from.
 
 **Windows**
 
@@ -53,14 +59,16 @@ Make sure the executable permission is set before running:
 
 ```bash
 chmod +x /www/wwwroot/avaproxy-dedicated/AvaServer
-/www/wwwroot/avaproxy-dedicated/AvaServer
+cd /www/wwwroot/avaproxy-dedicated
+./AvaServer
 
 ```
 
 **Linux (Framework-Dependent)**
 
 ```bash
-dotnet /www/wwwroot/avaproxy-dedicated/AvaServer.dll
+cd /www/wwwroot/avaproxy-dedicated
+dotnet AvaServer.dll
 
 ```
 
@@ -73,17 +81,19 @@ http://localhost:29000/
 
 Open this in a browser on the same machine to complete the initial setup wizard.
 
-> The Admin UI only listens on localhost and is not accessible from outside the machine.
+> By default, the Admin UI only listens on localhost and can't be reached from outside the machine. You can change this with **Allow Remote Access** in the server settings of the Admin UI. The Admin UI warns that this has security risks.
 
 ---
 
 ## First-time Setup
 
-1. Open `http://localhost:29000/` in a browser on the server machine
-2. Create an admin account
-3. Configure the server display name, Root Domain Name, and transport ports
-4. Generate initial access keys to share with clients
-5. Complete the wizard
+1. Open `http://localhost:29000/` in a browser on the server machine. It opens the setup page.
+2. Click **Start Checking** to run the requirement checks, then **Continue**
+3. Create an admin account
+4. Check the **Public Host** (the public IP address or domain that clients connect to), then set the **Display Name** and **Root Domain Name**
+5. Copy or share the initial access keys, then click **Finish**
+
+You can change the transport ports later in the server settings of the Admin UI.
 
 ---
 
@@ -289,7 +299,3 @@ Once the server is running and ports are open:
 ---
 
 *Need help? Join the [Discussions](https://github.com/avashield/AvaProxy/discussions) to ask questions or share tips with the community.*
-
-```
-
-```

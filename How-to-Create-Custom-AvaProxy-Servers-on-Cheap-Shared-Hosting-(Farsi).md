@@ -122,7 +122,7 @@ https://ava.yourdomain.com
 
 از اینجا می‌توانید کاربران را اضافه کرده و کلیدهای اشتراک را مدیریت کنید.
 
-[راهنمای کامل تنظیم رابط مدیریتی](https://github.com/avashield/AvaProxy/wiki)
+[راهنمای کامل تنظیم رابط مدیریتی](https://github.com/avashield/AvaProxy/wiki/AvaProxy-Server-Admin-UI-Setup-Guide-(Farsi))
 
 <img width="1195" alt="" src="https://github.com/user-attachments/assets/c6506f40-60d6-489b-babe-f94ad2680665" />
 

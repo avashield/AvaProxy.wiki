@@ -8,8 +8,8 @@ Thank you for your interest in helping **spread digital freedom** by setting up 
 
 To get started, make sure you have:
 
--[.NET Runtime](https://dotnet.microsoft.com/en-us/download) installed  
-  **Version: .NET 10.0** (or newer if supported in future versions)
+- **Windows and Linux packages:** nothing else. They include everything they need.
+- **Portable packages:** the [.NET Runtime](https://dotnet.microsoft.com/en-us/download) 10.0 or newer. On shared hosting, this means support for ASP.NET Core 10.0.
 
 ---
 

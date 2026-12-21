@@ -112,7 +112,7 @@ If you see the AvaProxy Admin screen, the installation was successful.
 
 From here you can add users and manage shared secrets.
 
-[Read the full Admin UI setup guide](https://github.com/avashield/AvaProxy/wiki)
+[Read the full Admin UI setup guide](https://github.com/avashield/AvaProxy/wiki/AvaProxy-Server-Admin-UI-Setup-Guide)
 
 <img width="1195" alt="" src="https://github.com/user-attachments/assets/4745e1bc-61d5-42e9-8535-cba8b572e054" />
 
