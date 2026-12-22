@@ -10,6 +10,7 @@ AvaProxy is a modern, censorship-resistant VPN and proxy solution designed to be
 ### Documentation
 - [AvaProxy Server for Hostings](https://github.com/avashield/AvaProxy/wiki/AvaProxy-Server-Hosting-Guide)
 - [AvaProxy Server for VPS](https://github.com/avashield/AvaProxy/wiki/AvaProxy-Server-VPS-Guide)
+- [AvaProtocol Overview](https://github.com/avashield/AvaProxy/wiki/AvaProtocol-Overview)
 - [FAQs](https://github.com/avashield/AvaProxy/wiki/FAQ)
 
 ### Stay Connected
