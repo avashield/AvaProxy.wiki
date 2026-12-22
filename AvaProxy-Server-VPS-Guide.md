@@ -8,7 +8,7 @@ See also: [AvaProxy Transport Types Explained](./AvaProxy-Transport-Types-Explai
 
 ## Requirements
 
-- **Framework-Dependent:** .NET 10.0 Runtime or newer ([Download .NET](https://dotnet.microsoft.com/download))
+- **Framework-Dependent (portable package):** ASP.NET Core Runtime 10.0 or newer ([Download .NET](https://dotnet.microsoft.com/download))
 - **Self-Contained:** No runtime required (bundled executable)
 - A machine with a public IP address or a domain pointing to it
 - Ability to open inbound firewall ports

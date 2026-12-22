@@ -26,7 +26,7 @@ If you are not sure, use the VPN mode.
 
 The app is free.
 
-The server software is free to use today. We plan to offer paid plans for server owners who need more access keys. Your hosting company charges you separately for the hosting.
+The server software is free to use. Paid plans with more access keys are planned for server owners. Your hosting company charges you separately for the hosting.
 
 ### Which devices does it work on?
 
@@ -43,13 +43,13 @@ You need access to at least one server. Someone you trust can share theirs with 
 
 No. Neither the app nor the server keeps a browsing history.
 
-The server does save an error log, which helps its owner fix problems. When the server fails to reach a website, the address of that website can appear in this log.
+The server keeps an error log to help its owner fix problems.
 
 ### Why are some websites blocked?
 
 AvaProxy blocks adult websites, on both Android and Windows. It does this with family-safe DNS services such as Cloudflare for Families. The filter is always on, and neither users nor server owners can turn it off.
 
-Your server tests six of these services and uses the fastest one that works. Most of them block more than adult websites:
+Your server tests six of these services and uses the fastest one that works. Many of them also protect you from malware. This is what each one blocks:
 
 - **Cloudflare for Families**: malware and phishing
 - **CleanBrowsing**: malware and phishing
@@ -58,7 +58,7 @@ Your server tests six of these services and uses the fastest one that works. Mos
 - **Control D**: malware, ads, trackers, and websites about drugs and alcohol
 - **DNS4EU**: malware, phishing, and websites about drugs and violence
 
-Sometimes a normal website is blocked by mistake. If your server uses Cloudflare, you can [report it to Cloudflare](https://radar.cloudflare.com/categorization-feedback/). Server owners can see which service is active in the DNS settings of the Admin UI.
+If you think a website is blocked by mistake and your server uses Cloudflare, you can [report it to Cloudflare](https://radar.cloudflare.com/categorization-feedback/). Server owners can see which service is active in the DNS settings of the Admin UI.
 
 On Android, the app can tell you when a website is blocked. The option is in the settings: **Notify when a website is blocked**.
 
@@ -125,7 +125,7 @@ Ask in the [Discussions](https://github.com/avashield/AvaProxy/discussions), or 
 
 ### What does my hosting need?
 
-For the Hosted server, a plan that supports ASP.NET Core. The portable package needs the .NET 10 runtime, and it is the one to use on IIS. The Windows and Linux packages include the runtime.
+For the Hosted server, a plan that supports ASP.NET Core. The Windows and Linux packages include the .NET runtime. Only the portable package needs the ASP.NET Core Runtime 10.0, and it is the one to use on IIS.
 
 WebSockets are optional but recommended, because connections are faster with them.
 

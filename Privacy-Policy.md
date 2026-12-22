@@ -61,7 +61,13 @@ This is used purely for technical operation and is **never** used to scan or pro
 
 AvaProxy is designed to be safe for families and children by default:
 
-- **DNS-level filtering** of adult content is enforced using **Cloudflare Family DNS**.  
+- **DNS-level filtering** of adult content is enforced using trusted family-safe DNS services. The current providers are listed below and may change over time:
+  - Cloudflare for Families
+  - CleanBrowsing Adult Filter
+  - OpenDNS FamilyShield
+  - AdGuard Family
+  - Control D Family
+  - DNS4EU Child Protection
 - This blocks domains known for adult or unsafe content.  
 - **No deep content inspection** or traffic analysis is performed.  
 - This protection is **always enabled** and **cannot be turned off**.

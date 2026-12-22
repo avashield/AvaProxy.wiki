@@ -8,7 +8,7 @@ The **AvaProxy Client** is a lightweight app that lets you connect to your AvaPr
 
 - **Android Version:** [Available on Google Play](https://play.google.com/store/apps/details?id=com.avashield.avaproxy.client)
 - **Windows Version:** [Download from GitHub Releases](https://github.com/avashield/AvaProxy/releases)
-- **iOS Version:** Not supported yet—stay tuned!
+- **iOS Version:** Planned
 
 ---
 

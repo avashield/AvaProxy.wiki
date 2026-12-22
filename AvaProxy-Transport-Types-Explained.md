@@ -37,9 +37,9 @@ Direct, bare communication using the Ava Protocol over a plain TCP connection. N
 | | |
 |---|---|
 | **Speed** | Fastest |
-| **Disguise** | Looks like raw TCP traffic |
+| **Disguise** | Plain TCP stream, no extra layers |
 | **Extra encryption** | Ava Protocol only |
-| **Best for** | Networks with no filtering or restrictions |
+| **Best for** | Maximum speed on open networks |
 
 **Useful when** your network is open and you want maximum performance.
 
@@ -94,7 +94,7 @@ Adds TLS encryption on top of Ava Protocol and establishes a **WebSocket** conne
 
 > **Reliable fallback when WebSockets are unavailable.**
 
-Same as Hosted HTTPS WebSocket but uses standard HTTP request/response cycles instead of a persistent WebSocket connection. Slightly less efficient for data streaming.
+Same as Hosted HTTPS WebSocket but uses standard HTTP request/response cycles instead of a persistent WebSocket connection. WebSockets give the best streaming speed; this option works without them.
 
 | | |
 |---|---|
@@ -140,7 +140,7 @@ Ava Protocol over plain HTTP with no WebSocket requirement. Uses **HTTP long-pol
 | **Requires WebSockets** | No |
 | **Best for** | Maximum compatibility when nothing else works |
 
-**Limitation:** Because this transport relies on long-running HTTP requests, it may not work on networks or ISPs that actively block or time out large or long-duration downloads and uploads.
+**Note:** This transport uses long-running HTTP requests, so it works best where long downloads and uploads are allowed.
 
 **Useful as a last resort** when TLS is blocked *and* WebSockets are unavailable.
 
@@ -151,7 +151,7 @@ Ava Protocol over plain HTTP with no WebSocket requirement. Uses **HTTP long-pol
 
 | Transport | Server Type | Speed | TLS Layer | WebSocket | Works When... |
 |---|---|---|---|---|---|
-| **Direct TCP** | Dedicated | Fastest | No | No | Network has no restrictions |
+| **Direct TCP** | Dedicated | Fastest | No | No | You want the highest speed |
 | **Direct HTTPS** | Dedicated | Fast | Yes | No | Traffic monitoring / filtering |
 | **Hosted HTTPS WS** | Hosted | Fast | Yes | Yes | Standard hosting |
 | **Hosted HTTPS** | Hosted | Good | Yes | No | No WebSocket support |
@@ -161,7 +161,7 @@ Ava Protocol over plain HTTP with no WebSocket requirement. Uses **HTTP long-pol
 
 ## A Note on Security
 
-All transport types are **secure**. The **Ava Protocol** always encrypts your traffic end-to-end, regardless of which transport you choose. Transport types that add TLS simply provide an **extra layer of encryption** and make your traffic harder to distinguish from normal web browsing.
+All transport types are **secure**. The **Ava Protocol** always encrypts your traffic between your device and the AvaProxy server, regardless of which transport you choose. Transport types that add TLS simply provide an **extra layer of encryption** and make your traffic harder to distinguish from normal web browsing.
 
 
 *Need help? Join the [Discussions](https://github.com/avashield/AvaProxy/discussions) to get advice from the community.*

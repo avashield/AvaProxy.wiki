@@ -9,7 +9,7 @@ Thank you for your interest in helping **spread digital freedom** by setting up 
 To get started, make sure you have:
 
 - **Windows and Linux packages:** nothing else. They include everything they need.
-- **Portable packages:** the [.NET Runtime](https://dotnet.microsoft.com/en-us/download) 10.0 or newer. On shared hosting, this means support for ASP.NET Core 10.0.
+- **Portable packages:** the [ASP.NET Core Runtime](https://dotnet.microsoft.com/en-us/download) 10.0 or newer, on both Windows and Linux.
 
 ---
 
@@ -62,7 +62,3 @@ Suitable for environments like:
 - Self-hosted or **on-premise machines**
 
 Because you control the OS, you can configure more advanced features, run AvaProxy alongside other apps, or tweak performance and security settings to your liking.
-
----
-
-*More detailed instructions (including setup, configuration, and deployment tips) coming soon...*

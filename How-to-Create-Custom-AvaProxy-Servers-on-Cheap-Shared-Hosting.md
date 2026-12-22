@@ -43,13 +43,13 @@ If everything is working, the server will be added and ready to use.
 
 ## Create AvaProxy Servers on Shared Hosting
 
-Yes! — you can host **your own AvaProxy server** on cheap shared hosting!
+Yes! — you can host **your own AvaProxy server** on low-cost shared hosting!
 
 ### Choosing a Hosting Provider
 
 Your hosting must support:
 
-* **ASP.NET Core Runtime 10.0** (required)
+* **ASP.NET Core applications** (required)
 That's all you need!
 
 Other notes:
@@ -57,7 +57,7 @@ Other notes:
 * Subdomains are supported.
 * Works on **Windows and Linux hosting**.
 
-  * Most Linux hosts don’t come with .NET preinstalled, so you may need to ask your provider to install it.
+  * The Windows and Linux packages include the .NET runtime. Only the portable package needs the ASP.NET Core Runtime 10.0 on the host.
 
 ---
 
@@ -68,7 +68,7 @@ Minimal setup is required, but here are recommended settings:
 * **Enable WebSockets** → Strongly recommended for best performance.
 * **HTTPS** → Optional, but nice to have.
 * **Disable forced HTTPS redirect** → Only if you want to allow plain HTTP. This option is on by default on most providers including Azure App Services.
-  * Don’t worry about plain HTTP, AvaProxy always encrypts data transfers even over plain HTTP.
+  * AvaProxy always encrypts your data, even over plain HTTP.
 
 ---
 
